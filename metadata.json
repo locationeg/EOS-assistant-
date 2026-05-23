@@ -1,0 +1,6 @@
+{
+  "name": "EOS Agile Assistant & Second Brain",
+  "description": "An intuitive personal assistant organizing your calendar and tasks with EOS rules, Jira Agile sprints, voice commands, document uploads, and Google Workspace integrations.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
